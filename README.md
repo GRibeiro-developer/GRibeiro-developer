@@ -10,10 +10,6 @@
 
 ###
 
-<img align="right" height="150" src="https://avatars.githubusercontent.com/u/198685745?v=4" />
-
-###
-
 <div data-importer="techs" align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="30" alt="java logo"  />
   <img width="12" />
